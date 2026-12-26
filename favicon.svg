@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lam Projects">
+  <path d="M12 6h40a8 8 0 0 1 8 8v26a8 8 0 0 1-8 8H28l-12 10v-10h-4a8 8 0 0 1-8-8V14a8 8 0 0 1 8-8z" fill="#FF5A36"/>
+  <rect x="20" y="18" width="5" height="20" rx="2" fill="#14161F"/>
+  <circle cx="36" cy="28" r="3.2" fill="#14161F"/>
+  <circle cx="46" cy="28" r="3.2" fill="#14161F"/>
+</svg>
