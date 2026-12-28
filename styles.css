@@ -204,6 +204,8 @@ footer { border-top: 1px solid var(--line); padding: 32px 0; font-size: .9rem; c
 .foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
 .foot a { color: var(--muted); }
 .foot-links { display: flex; gap: 20px; }
+/* Keep footer links clear of the floating WhatsApp button */
+footer:has(+ .wa-float) { padding-bottom: 100px; }
 
 /* Floating WhatsApp */
 .wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 60; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--wa); color: #fff; box-shadow: 0 12px 28px -8px rgba(0, 0, 0, .6); transition: transform .2s, opacity .3s; }
